@@ -1,49 +1,42 @@
-<h1 align="center">Hi there, I'm Vishvam 👋</h1>
-
-<h3 align="center">Final-Year CS Undergrad | Building AI/ML Products | ML Engineer in the Making</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E86DE&center=true&vCenter=true&width=600&lines=Building+Full-Stack+AI+Products;LLMs+%2B+RAG+%2B+Fine-Tuning;Turning+Ideas+into+Deployed+Apps;Open+to+Placements+2026" alt="Typing SVG" />
+  <img src="./assets/profile.svg" width="100%" alt="Vishvam Prajapati · Full-Stack &amp; AI Developer" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/vishvamkumarprajapati"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:vishvamprajapati26@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://instagram.com/vishvam_26"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <strong>Open to internships and freelance projects</strong><br />
+  <a href="https://www.linkedin.com/in/vishvamkumarprajapati/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:vishvamprajapati26@gmail.com">Email me</a>
 </p>
 
----
+I'm Vishvam, a final-year **Computer Science & Engineering** student at **JECRC University, Jaipur** (Class of 2027). I build Python APIs and React interfaces for machine learning tools. My current focus is **retrieval-augmented generation (RAG)**, especially how to show readers the evidence behind an answer.
 
-### 🚀 About Me
+## Featured projects
 
-- 🎓 Final-year **Computer Science** student at **JECRC University, Jaipur**
-- 🤖 Self-taught in **Data Science & Machine Learning** — building an end-to-end AI/ML portfolio from scratch
-- 🛠️ Currently building a **JARVIS-style voice-controlled desktop assistant** (Whisper STT + LLM + PyAutoGUI)
-- 🧠 Comfortable across the full ML stack: data cleaning → model fine-tuning → API deployment → frontend
-- 📈 Actively preparing for **campus placements 2026**
-- 💬 Ask me about: LLM fine-tuning (QLoRA), RAG pipelines, FastAPI + Colab/ngrok deployment patterns
+### [Nexora AI](https://github.com/vishvam26/Nexora-AI) · Document search
 
----
+Ask a question about a PDF or spreadsheet and trace the answer back to its source. I built a search pipeline that combines exact keyword matches with semantic similarity, then reranks the results before generating an answer.
 
-### 🧩 Featured Projects
+`Python` `FastAPI` `Next.js` `Qdrant` `Docker`
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| 🗂️ [**SyncEval Studio**](https://github.com/vishvam26/) | AI dataset quality validation tool — fuzzy dedup, health scoring, LLM rubric judge | Python, ChromaDB, FastAPI, React |
-| 🔍 [**ReviewGuard AI**](https://github.com/vishvam26/fake-review-detector) | Fake review detector trained on 568K+ Amazon reviews | XGBoost, FastAPI, React/Vite |
-| 💬 [**GitHub Repo Chatbot**](https://github.com/vishvam26/) | RAG-powered chatbot that analyzes & answers questions about any GitHub repo | Sentence-Transformers, ChromaDB, Gemini, FastAPI |
-| 🎓 [**NexaStudy**](https://github.com/vishvam26/) | Student platform with a study-restricted LLM chatbot | Qwen2.5, FastAPI, React |
-| 🧬 [**CodeGuru Desi**](https://github.com/vishvam26/) | Fine-tuned CodeLlama-7B using QLoRA for code generation | PyTorch, TRL, Lightning AI |
+[Live demo](https://nexora-ai-five-gamma.vercel.app/) · [Search code](https://github.com/vishvam26/Nexora-AI/blob/main/apps/backend/app/services/hybrid_search_service.py) · [Citations](https://github.com/vishvam26/Nexora-AI/blob/main/apps/backend/app/services/citation_service.py)
 
----
+### [ReviewGuard](https://github.com/vishvam26/fake-review-detector) · Review screening
 
-### 🛠️ Tech Stack
+Screen a single review or upload a CSV and export the results. Starting with **568,000+ Amazon food reviews**, I removed duplicates and trained an XGBoost classifier on a balanced sample. The labels come from review patterns, so each flag is a prompt for human review.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,nextjs,js,html,css,git,github,docker,supabase,vscode" />
-</p>
+`TF-IDF` `XGBoost` `FastAPI` `React` `SQLite`
 
-**ML/AI:** PyTorch · Transformers · LangChain · ChromaDB · QLoRA/PEFT · Hugging Face  
-**Backend:** FastAPI · Flask · Node.js  
-**Frontend:** React · Next.js · Vite · Tailwind CSS  
-**Tools:** Power BI · Colab · ngrok · Docker · Vercel
+[Live demo](https://fake-review-detector-ochre.vercel.app/) · [Notebook](https://github.com/vishvam26/fake-review-detector/blob/main/notebook/fake_review_detector_EDA.ipynb) · [API code](https://github.com/vishvam26/fake-review-detector/blob/main/backend/main.py)
+
+## Experience & data analysis
+
+**Data Analysis Intern · Samatrix Consulting**<br />
+June – July 2025
+
+I simulated call-centre queues in NumPy to study how staffing affects wait times. I also used a two-proportion z-test to compare conversion rates in an A/B test.
+
+**More notebooks** &nbsp; [FIFA](https://github.com/vishvam26/EDA-Projects/blob/master/FIFAdataset.ipynb) · [IPL](https://github.com/vishvam26/EDA-Projects/blob/master/ipldata.ipynb) · [Portfolio risk](https://github.com/vishvam26/Portfolio-Risk-Assessment-1-Day-95-VaR)
+
+## Work with me
+
+Need a React dashboard, a new API endpoint or a Python script to automate a weekly report? [Email me your project brief](mailto:vishvamprajapati26@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/vishvamkumarprajapati/).
